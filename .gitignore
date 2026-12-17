@@ -1,0 +1,21 @@
+# Build & packaging artifacts
+build/
+dist/
+Output/
+build_deps/
+*.exe
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Logs, caches & local config
+*.log
+.env
+.DS_Store
+Thumbs.db
